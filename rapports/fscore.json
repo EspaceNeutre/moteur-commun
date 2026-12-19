@@ -1,0 +1,1122 @@
+{
+ "AALB.AS": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "ABI.BR": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "ABVX.PA": {
+  "date": "2026-12-04",
+  "score": 4.5,
+  "tests": 8
+ },
+ "AC.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "ACKB.BR": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "AD.AS": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ADP.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ADS.DE": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ADYEN.AS": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "AENA.MC": {
+  "date": "2026-12-05",
+  "score": 8.0,
+  "tests": 9
+ },
+ "AF.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "AI.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "AIR.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "AKE.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "AKW.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "AKZA.AS": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "ALCAT.PA": {
+  "date": "2026-12-05",
+  "score": 4.0,
+  "tests": 9
+ },
+ "ALFPC.PA": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "ALO.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "AM.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "AMS.MC": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "APAM.AS": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "ARAMI.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ARCAD.AS": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "ARGX.BR": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "ASM.AS": {
+  "date": "2026-12-04",
+  "score": 9.0,
+  "tests": 9
+ },
+ "ASML.AS": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "ATE.PA": {
+  "date": "2026-12-03",
+  "score": 4.5,
+  "tests": 8
+ },
+ "ATO.PA": {
+  "date": "2026-12-03",
+  "score": 4.0,
+  "tests": 9
+ },
+ "AUB.PA": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "AYV.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "AZE.BR": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "BAR.BR": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BAS.DE": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BAYN.DE": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "BB.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BEI.DE": {
+  "date": "2026-12-04",
+  "score": 6.8,
+  "tests": 8
+ },
+ "BEN.PA": {
+  "date": "2026-12-05",
+  "score": 3.0,
+  "tests": 9
+ },
+ "BESI.AS": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "BIM.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BLC.PA": {
+  "date": "2026-12-05",
+  "score": 8.0,
+  "tests": 9
+ },
+ "BMW.DE": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "BN.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BOI.PA": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "BOL.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BON.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BUR.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "BVI.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "CA.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "CAP.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "CDA.PA": {
+  "date": "2026-12-05",
+  "score": 9.0,
+  "tests": 9
+ },
+ "CEN.PA": {
+  "date": "2026-12-05",
+  "score": 8.0,
+  "tests": 9
+ },
+ "CLARI.PA": {
+  "date": "2026-12-03",
+  "score": 9.0,
+  "tests": 9
+ },
+ "COLO-B.CO": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "CRI.PA": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "DBG.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "DEC.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "DG.PA": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "DHL.DE": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "DIE.BR": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "DIM.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "DSFIR.AS": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "DSV.CO": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "DSY.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "DTE.DE": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "EDP.LS": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "EL.PA": {
+  "date": "2026-12-03",
+  "score": 4.0,
+  "tests": 9
+ },
+ "ELI.BR": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ELIOR.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ELIS.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "EMEIS.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "EN.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ENEL.MI": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "ENGI.PA": {
+  "date": "2026-12-03",
+  "score": 4.0,
+  "tests": 9
+ },
+ "ENI.MI": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "ENR.DE": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "EQS.PA": {
+  "date": "2026-12-04",
+  "score": null,
+  "tests": 3
+ },
+ "ERA.PA": {
+  "date": "2026-12-03",
+  "score": 3.4,
+  "tests": 8
+ },
+ "ERF.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ETL.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "EXA.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "EXENS.PA": {
+  "date": "2026-12-03",
+  "score": 4.5,
+  "tests": 8
+ },
+ "FDJU.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "FER.MC": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "FGR.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "FII.PA": {
+  "date": "2026-12-03",
+  "score": 9.0,
+  "tests": 9
+ },
+ "FNAC.PA": {
+  "date": "2026-12-05",
+  "score": 4.0,
+  "tests": 9
+ },
+ "FPE3.DE": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "FR.PA": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "FRVIA.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "GBT.PA": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "GET.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "GLO.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "GNFT.PA": {
+  "date": "2026-12-03",
+  "score": 3.0,
+  "tests": 9
+ },
+ "GTT.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "HAG.DE": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "HCO.PA": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "HEIA.AS": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "HEN3.DE": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "HO.PA": {
+  "date": "2026-12-03",
+  "score": 9.0,
+  "tests": 9
+ },
+ "IBE.MC": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "IDL.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "IFX.DE": {
+  "date": "2026-12-04",
+  "score": 4.0,
+  "tests": 9
+ },
+ "IMCD.AS": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "INF.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "IPN.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "IPS.PA": {
+  "date": "2026-12-03",
+  "score": 4.5,
+  "tests": 8
+ },
+ "ITP.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "ITX.MC": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "JCQ.PA": {
+  "date": "2026-12-05",
+  "score": 8.0,
+  "tests": 9
+ },
+ "JMT.LS": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "KER.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "KNEBV.HE": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "KOF.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "KPN.AS": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "KRX.IR": {
+  "date": "2026-12-05",
+  "score": 8.0,
+  "tests": 9
+ },
+ "KRZ.IR": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "LBIRD.PA": {
+  "date": "2026-12-05",
+  "score": 8.0,
+  "tests": 9
+ },
+ "LDO.MI": {
+  "date": "2026-12-04",
+  "score": 9.0,
+  "tests": 9
+ },
+ "LIGHT.AS": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "LOTB.BR": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "LOUP.PA": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "LPE.PA": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "LR.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "LSS.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "LTA.PA": {
+  "date": "2026-12-05",
+  "score": 3.9,
+  "tests": 7
+ },
+ "MAU.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "MBG.DE": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "MC.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "MDM.PA": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "MEDCL.PA": {
+  "date": "2026-12-03",
+  "score": 3.0,
+  "tests": 9
+ },
+ "MELE.BR": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "ML.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "MMT.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "MONC.MI": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "MRN.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "MT.AS": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "MTU.PA": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "MTX.DE": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "NANO.PA": {
+  "date": "2026-12-03",
+  "score": 3.4,
+  "tests": 8
+ },
+ "NESTE.HE": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "NEX.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "NK.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "NOKIA.HE": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "NOVO-B.CO": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "NRO.PA": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "OPM.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "OR.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "ORA.PA": {
+  "date": "2026-12-03",
+  "score": 6.8,
+  "tests": 8
+ },
+ "OVH.PA": {
+  "date": "2026-12-03",
+  "score": null,
+  "tests": 4
+ },
+ "PHIA.AS": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "PIG.PA": {
+  "date": "2026-12-05",
+  "score": 4.0,
+  "tests": 9
+ },
+ "PLNW.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "PLX.PA": {
+  "date": "2026-12-03",
+  "score": 7.9,
+  "tests": 8
+ },
+ "PROX.BR": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "PRX.AS": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "PRY.MI": {
+  "date": "2026-12-04",
+  "score": 9.0,
+  "tests": 9
+ },
+ "PST.MI": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "PUB.PA": {
+  "date": "2026-12-03",
+  "score": 6.8,
+  "tests": 8
+ },
+ "QDT.PA": {
+  "date": "2026-12-05",
+  "score": 3.0,
+  "tests": 9
+ },
+ "RACE.MI": {
+  "date": "2026-12-04",
+  "score": 9.0,
+  "tests": 9
+ },
+ "RAND.AS": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "RBT.PA": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "RCO.PA": {
+  "date": "2026-12-03",
+  "score": 4.0,
+  "tests": 9
+ },
+ "REP.MC": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "RHM.DE": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "RI.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "RMS.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "RNO.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "RUI.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "RXL.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "SAF.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "SAMS.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "SAN.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "SAP.DE": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "SAVE.PA": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "SDG.PA": {
+  "date": "2026-12-05",
+  "score": 5.0,
+  "tests": 9
+ },
+ "SESG.PA": {
+  "date": "2026-12-03",
+  "score": 4.0,
+  "tests": 9
+ },
+ "SGO.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "SHL.DE": {
+  "date": "2026-12-04",
+  "score": null,
+  "tests": 4
+ },
+ "SIE.DE": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "SK.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "SOI.PA": {
+  "date": "2026-12-03",
+  "score": 4.0,
+  "tests": 9
+ },
+ "SOLB.BR": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "SOP.PA": {
+  "date": "2026-12-03",
+  "score": 8.0,
+  "tests": 9
+ },
+ "SPIE.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "STF.PA": {
+  "date": "2026-12-04",
+  "score": 4.0,
+  "tests": 9
+ },
+ "STLAP.PA": {
+  "date": "2026-12-03",
+  "score": 2.0,
+  "tests": 9
+ },
+ "STMPA.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "SU.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "SW.PA": {
+  "date": "2026-12-03",
+  "score": null,
+  "tests": 3
+ },
+ "SWP.PA": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "SY1.DE": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "SYENS.BR": {
+  "date": "2026-12-04",
+  "score": 4.0,
+  "tests": 9
+ },
+ "TE.PA": {
+  "date": "2026-12-03",
+  "score": 4.0,
+  "tests": 9
+ },
+ "TEP.PA": {
+  "date": "2026-12-03",
+  "score": 6.0,
+  "tests": 9
+ },
+ "TFI.PA": {
+  "date": "2026-12-03",
+  "score": 7.0,
+  "tests": 9
+ },
+ "THEP.PA": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "TRI.PA": {
+  "date": "2026-12-04",
+  "score": 4.0,
+  "tests": 9
+ },
+ "TRN.MI": {
+  "date": "2026-12-04",
+  "score": null,
+  "tests": 2
+ },
+ "TTE.PA": {
+  "date": "2026-12-03",
+  "score": 5.0,
+  "tests": 9
+ },
+ "UBI.PA": {
+  "date": "2026-12-04",
+  "score": 3.0,
+  "tests": 9
+ },
+ "UCB.BR": {
+  "date": "2026-12-04",
+  "score": 9.0,
+  "tests": 9
+ },
+ "UMG.AS": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "UMI.BR": {
+  "date": "2026-12-04",
+  "score": 9.0,
+  "tests": 9
+ },
+ "UPM.HE": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "VAC.PA": {
+  "date": "2026-12-05",
+  "score": 6.0,
+  "tests": 9
+ },
+ "VCT.PA": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "VETO.PA": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "VIE.PA": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "VIRI.PA": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "VIRP.PA": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "VIV.PA": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "VK.PA": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "VLA.PA": {
+  "date": "2026-12-04",
+  "score": 2.0,
+  "tests": 9
+ },
+ "VOW3.DE": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "VPK.AS": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ },
+ "VRLA.PA": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "VU.PA": {
+  "date": "2026-12-04",
+  "score": 8.0,
+  "tests": 9
+ },
+ "VWS.CO": {
+  "date": "2026-12-05",
+  "score": 8.0,
+  "tests": 9
+ },
+ "WAVE.PA": {
+  "date": "2026-12-05",
+  "score": 7.0,
+  "tests": 9
+ },
+ "WKL.AS": {
+  "date": "2026-12-04",
+  "score": 7.0,
+  "tests": 9
+ },
+ "WLN.PA": {
+  "date": "2026-12-04",
+  "score": 5.0,
+  "tests": 9
+ },
+ "XFAB.PA": {
+  "date": "2026-12-04",
+  "score": 6.0,
+  "tests": 9
+ }
+}
