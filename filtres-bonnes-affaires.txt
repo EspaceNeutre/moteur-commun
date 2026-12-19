@@ -1,0 +1,14 @@
+# =============================================================================
+#  FILTRES ELIMINATOIRES DES BONNES AFFAIRES
+# =============================================================================
+#  Lu par bonnes_affaires.py. Format : nom = valeur (virgule ou point decimal ;
+#  # = commentaire). Les cibles d allocation du portefeuille sont dans le depot
+#  prive, fichier cibles.txt.
+# -----------------------------------------------------------------------------
+
+ba_dette_ebitda_max = 2.5
+ba_marge_op_min  = 0.10
+ba_rentabilite_min = 0.10 # rentabilite des capitaux propres
+ba_capi_min      = 1000000000
+ba_fscore_min    = 6      # score de Piotroski, sur 9
+ba_tendance_pct_min = 30  # tendance 12-1 mois hors des 30 % les plus faibles
