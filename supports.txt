@@ -1,0 +1,255 @@
+# =============================================================================
+#  CATALOGUE DES SUPPORTS
+# =============================================================================
+#
+#  Ce fichier decrit CE QUI EXISTE dans le portefeuille : pour chaque valeur, son
+#  identifiant, son enveloppe, l endroit ou aller chercher son cours, et la facon
+#  de la classer dans la synthese.
+#
+#  Il ne dit rien de ce que tu possedes : les quantites et les prix d achat sont
+#  dans apports.csv, qui est un journal date. Deux fichiers, deux roles :
+#      supports.txt  ->  la fiche d identite des valeurs      (change rarement)
+#      apports.csv   ->  l historique de tes mouvements       (change souvent)
+#
+#  Ce fichier est lu par le tableau de bord (index.html), par le recuperateur de
+#  valeurs liquidatives (scraper.py) et par l historisation du patrimoine
+#  (patrimoine.py). Ajouter une valeur au portefeuille se fait donc ICI, et
+#  nulle part ailleurs.
+#
+# -----------------------------------------------------------------------------
+#  COMMENT C EST ECRIT
+# -----------------------------------------------------------------------------
+#
+#  Un support = un bloc. Le titre entre crochets est l intitule, c est lui qu il
+#  faut recopier dans apports.csv et c est lui qui s affiche a l ecran.
+#  Ensuite une ligne par renseignement, sous la forme  nom = valeur.
+#  Les lignes vides et les lignes commencant par # sont ignorees.
+#
+#      cle           Identifiant technique.
+#                    Valeur cotee   -> symbole Yahoo Finance (ex. AIR.PA, ASML.AS)
+#                    Fonds non cote -> code ISIN             (ex. QS0009080175)
+#                    Livret         -> nom court au choix    (ex. LIVRET-A)
+#
+#      enveloppe     PEG, PEA, AV ou LIV (livrets). Determine la section
+#                    d affichage et le regroupement des plus-values.
+#
+#      source        Ou trouver la valeur du jour :
+#                      yahoo       cotation en direct (actions et ETF)
+#                      amundi-ee   API Amundi epargne salariale, pour les ISIN QS...
+#                      amundi-fr   API Amundi grand public, pour les ISIN FR...
+#                      abcbourse   page produit abcbourse.com, url obligatoire
+#                      boursier    page produit boursier.com, url obligatoire
+#                      fixe        aucun cours : une part vaut toujours 1 EUR.
+#                                  Pour les livrets. Dans apports.csv, la
+#                                  quantite est alors le montant en euros
+#                                  (prix 1 pour un versement, 0 pour des
+#                                  interets, quantite negative pour un retrait).
+#
+#      url           Adresse de la page produit. Uniquement pour abcbourse
+#                    et boursier ; inutile pour les autres sources.
+#
+#      actions       Part de la valeur qui est investie en actions, entre 0 et 1.
+#                    1 pour une action ou un ETF actions, 0 pour un monetaire ou
+#                    un obligataire, une fraction pour un fonds mixte.
+#
+#      geo           Repartition geographique de la POCHE ACTIONS.
+#                    Trois destinations possibles :
+#                      monde      pays developpes HORS Europe (Etats-Unis,
+#                                 Japon, Canada, Australie...)
+#                      euro       Europe (zone euro, Royaume-Uni, Suisse,
+#                                 pays nordiques)
+#                      emergents  pays emergents
+#                    Une seule    ->  geo = euro
+#                    Un melange   ->  geo = monde 0.85 + euro 0.15
+#                    Un fonds MSCI World s ecrit monde 0.85 + euro 0.15 : la
+#                    part europeenne du MSCI World est d environ 15 % (fiche
+#                    MSCI du 30/10/2026). A revoir une fois par an.
+#                    Inutile de la renseigner si actions = 0.
+#
+#      taux          Livrets seulement : taux annuel en %, avec sa date d effet.
+#                    Plusieurs taux separes par +, ex.
+#                        taux = 2026-01-01 1.70 + 2026-02-01 1.50
+#                    Ajouter le nouveau taux a chaque revision (1er fevrier,
+#                    1er aout). Les interets de l annee en cours sont calcules
+#                    par quinzaine et comptes comme gain ; au 31 decembre,
+#                    saisir les interets credites dans apports.csv (prix 0).
+#
+#      frais         Unites de compte d assurance vie : frais de gestion en %
+#                    PAR TRIMESTRE, preleves par l assureur en diminuant le
+#                    nombre de parts, ex.  frais = 0.1875
+#                    Le prelevement est calcule tout seul au dernier jour de
+#                    chaque trimestre (31/03, 30/06, 30/09, 31/12) : nombre de
+#                    parts detenues ce jour-la x taux. Rien a saisir dans
+#                    apports.csv. Il baisse la quantite sans toucher au prix de
+#                    revient et ne compte pas comme un retrait : c est une
+#                    perte. Absent = pas de frais (fonds euros, PEA, PEG).
+#
+# -----------------------------------------------------------------------------
+#  L ORDRE DES BLOCS EST L ORDRE D AFFICHAGE a l interieur de chaque enveloppe.
+#  Deplacer un bloc reorganise le tableau de bord, sans rien casser.
+# -----------------------------------------------------------------------------
+
+
+# =============================== PEG / PER ===================================
+
+[Actions Internationales ESR]
+cle       = QS0009080175
+enveloppe = PEG
+source    = amundi-ee
+actions   = 1.00
+geo       = monde 0.85 + euro 0.15
+# Fonds Amundi actions monde, benchmark MSCI World. Contient la tranche PEG et
+# la tranche PER, qui partagent la meme valeur liquidative.
+
+[Label Equilibre ESR]
+cle       = QS0009080746
+enveloppe = PEG
+source    = amundi-ee
+actions   = 0.50
+geo       = monde 0.425 + euro 0.575
+# Fonds mixte, bande de gestion 35-65% d actions ; on retient 50% en moyenne.
+# Sa poche actions est pour moitie MSCI World (dont 15 % d Europe), pour
+# moitie zone euro (MSCI EMU) : 0,5 x 0,85 = 0,425 hors Europe, 0,5 x 0,15
+# + 0,5 = 0,575 Europe.
+
+[Label Monetaire ESR]
+cle       = QS0009080720
+enveloppe = PEG
+source    = amundi-ee
+actions   = 0.00
+# Monetaire : 100% defensif, aucune poche actions a repartir.
+
+[Airbus]
+cle       = AIR.PA
+enveloppe = PEG
+source    = yahoo
+actions   = 1.00
+geo       = euro
+# Actionnariat salarie. Action du CAC 40, donc classee Europe.
+
+
+# ==================================== PEA ====================================
+
+[ETF MSCI World]
+cle       = WPEA.PA
+enveloppe = PEA
+source    = yahoo
+actions   = 1.00
+geo       = monde 0.85 + euro 0.15
+# Coeur du PEA. MSCI World : environ 15 % d Europe.
+
+[ETF Asie Emergente]
+cle       = PAASI.PA
+enveloppe = PEA
+source    = yahoo
+actions   = 1.00
+geo       = emergents
+# ETF Amundi PEA Asie Emergente (FR0013412012), replication synthetique.
+
+[ETF MSCI Europe]
+cle       = PCEU.PA
+enveloppe = PEA
+source    = yahoo
+actions   = 1.00
+geo       = euro
+# ETF Amundi PEA MSCI Europe (FR0013412038), replication synthetique. Europe
+# large, Royaume-Uni et Suisse compris ; classee Europe.
+
+[ASML]
+cle       = ASML.AS
+enveloppe = PEA
+source    = yahoo
+actions   = 1.00
+geo       = euro
+# ASML Holding (NL0010273215), Euronext Amsterdam. Societe neerlandaise, donc
+# classee Europe.
+
+[Air Liquide]
+cle       = AI.PA
+enveloppe = PEA
+source    = yahoo
+actions   = 1.00
+geo       = euro
+# Air Liquide (FR0000120073), Euronext Paris. Action du CAC 40, donc classee
+# Europe, comme Airbus.
+
+[GENFIT]
+cle       = GNFT.PA
+enveloppe = PEA
+source    = yahoo
+actions   = 1.00
+geo       = euro
+# GENFIT (FR0004163111), biotech lilloise cotee sur Euronext Paris. Societe
+# francaise, donc classee Europe.
+
+
+# ============================== ASSURANCE VIE ================================
+
+[Amundi Euro Liquidity]
+cle       = FR0011408798
+enveloppe = AV
+source    = amundi-fr
+actions   = 0.00
+frais     = 0.1875
+# Support de liquidite, utilise pour les arbitrages.
+
+[Carmignac Securite]
+cle       = FR0010149120
+enveloppe = AV
+source    = abcbourse
+url       = https://www.abcbourse.com/opcvm/carmignac-securite-aw-eur-acc_sFR0010149120
+actions   = 0.00
+frais     = 0.1875
+# Obligataire court terme.
+
+[ODDO Global Target 2029]
+cle       = FR001400HHQ5
+enveloppe = AV
+source    = boursier
+url       = https://www.boursier.com/opcvm/cours/oddo-bhf-global-target-ig-2029-cr-eur-FR001400HHQ5,FR.html
+actions   = 0.00
+frais     = 0.1875
+# Obligataire date, echeance 2029.
+
+[ETF Euro Corporate SRI]
+cle       = CC4.PA
+enveloppe = AV
+source    = yahoo
+actions   = 0.00
+frais     = 0.1875
+# ETF obligataire d entreprises zone euro (LU1681039647). Cote, donc source yahoo,
+# bien qu il soit loge en assurance vie.
+
+
+[Fonds euros]
+cle       = FONDS-EUROS
+enveloppe = AV
+source    = fixe
+actions   = 0.00
+# Fonds euros de l assurance vie BoursoVie. Gere comme un livret : 1 part = 1 EUR,
+# versements saisis dans apports.csv (montant ; 1), participation aux benefices
+# saisie au 31 decembre une fois creditee (montant ; 0). Pas de taux ici : le
+# rendement n est connu qu en fin d annee. Ne compte pas dans les unites de compte.
+
+
+# ================================== LIVRETS ==================================
+# Epargne reglementee, 100 % defensive. Pas de cours : le solde est la somme
+# des mouvements du journal (section "# --- Livrets" de apports.csv), plus les
+# interets courus de l annee, calcules par quinzaine avec les taux ci-dessous.
+# Taux 2026 (Livret A et LDDS alignes) : 1,70 % en janvier, 1,50 % du 1er fevrier
+# au 31 juillet, 1,70 % a partir du 1er aout.
+
+[Livret A]
+cle       = LIVRET-A
+enveloppe = LIV
+source    = fixe
+actions   = 0.00
+taux      = 2026-01-01 1.70 + 2026-02-01 1.50 + 2026-08-01 1.70
+
+[LDDS]
+cle       = LDDS
+enveloppe = LIV
+source    = fixe
+actions   = 0.00
+taux      = 2026-01-01 1.70 + 2026-02-01 1.50 + 2026-08-01 1.70
+# Livret de developpement durable et solidaire.
