@@ -1,0 +1,47 @@
+name: Mise a jour VL Amundi
+
+on:
+  schedule:
+    # 3 passages par jour ouvre, en UTC :
+    #  6h  -> VL Amundi publiee la veille au soir
+    # 12h  -> filet de securite si le passage du matin a echoue
+    # 17h  -> apres la cloture d'Euronext (17h35 Paris = 15h35 UTC l'ete,
+    #         16h35 UTC l'hiver). Le patrimoine du jour est calcule une heure
+    #         plus tard dans le depot prive du portefeuille, a partir de ces VL.
+    - cron: "0 6,12,17 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-nav:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Recuperer le depot
+        uses: actions/checkout@v4
+
+      - name: Installer Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Installer les dependances
+        run: |
+          pip install curl-cffi playwright
+          python -m playwright install --with-deps chromium
+
+      - name: Lancer le robot
+        run: python scraper.py
+
+      - name: Commiter si modifie
+        run: |
+          git config user.name "nav-bot"
+          git config user.email "nav-bot@users.noreply.github.com"
+          if [ -n "$(git status --porcelain nav.json history.json)" ]; then
+            git add nav.json history.json
+            git commit -m "MAJ VL"
+            git push
+          else
+            echo "Aucun changement."
+          fi
