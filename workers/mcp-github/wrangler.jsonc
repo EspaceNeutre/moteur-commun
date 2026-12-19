@@ -1,0 +1,23 @@
+{
+  // Configuration du Worker "mcp-github".
+  //
+  // Serveur MCP qui donne a Claude la lecture et l'ecriture sur les depots
+  // GitHub autorise. Contrairement au Worker alerte-asml, il n'a ni cron ni
+  // stockage KV : il ne fait que repondre a des requetes.
+  //
+  // Les SECRETS ne figurent jamais ici : voir README.md.
+
+  "name": "mcp-github",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-05",
+
+  // Identifiant du compte Cloudflare : a recopier depuis le tableau de bord
+  // le jour ou un deploiement par Wrangler est mis en place (volontairement
+  // absent du depot).
+  "account_id": "A_RENSEIGNER",
+
+  // Journalisation des requetes, consultable dans l'onglet Observability.
+  "observability": {
+    "enabled": true
+  }
+}
