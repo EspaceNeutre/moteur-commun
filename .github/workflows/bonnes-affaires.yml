@@ -1,0 +1,60 @@
+name: Bonnes affaires (pre-analyse)
+
+# Classement quotidien de la poche bonnes affaires (regles.md §5) par
+# bonnes_affaires.py : valeur, qualite (dont score de Piotroski), tendance.
+# Ecrit rapports/bonnes-affaires.md et .csv, et le cache rapports/fscore.json.
+# Le journal d execution rapports/bonnes-affaires.log est commite meme en cas
+# d echec, pour que Claude puisse lire l erreur sans acces a l onglet Actions.
+# Aucun message Telegram : Claude lit le resultat dans la note du soir.
+#
+# Lancements : chaque jour ouvre a 16:55 UTC (17:55 Paris l hiver, 18:55 l ete),
+# a la demande de la tache du soir de Claude (commit de rapports/demande-ba.txt),
+# a chaque modification du script, et a la main (Run workflow).
+
+on:
+  schedule:
+    - cron: "55 16 * * 1-5"
+  push:
+    branches: [ main ]
+    paths: [ 'rapports/demande-ba.txt', 'bonnes_affaires.py', '.github/workflows/bonnes-affaires.yml' ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: bonnes-affaires
+  cancel-in-progress: false
+
+jobs:
+  pre-analyse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Dependances
+        run: pip install curl-cffi yfinance pandas 2>&1 | tail -3
+
+      - name: Pre-analyse
+        run: |
+          mkdir -p rapports
+          set -o pipefail
+          { echo "Lancement du $(date -u +%Y-%m-%dT%H:%MZ)"; python -u -B bonnes_affaires.py; } 2>&1 | tee rapports/bonnes-affaires.log
+
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "ba-bot"
+          git config user.email "ba-bot@users.noreply.github.com"
+          git add rapports/bonnes-affaires.log
+          git add rapports/bonnes-affaires.md rapports/bonnes-affaires.csv rapports/fscore.json 2>/dev/null || true
+          git commit -m "bonnes affaires $(date -u +%Y-%m-%d)" || exit 0
+          for i in 1 2 3; do
+            git pull --rebase && git push && break
+            sleep 10
+          done
