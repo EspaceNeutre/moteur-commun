@@ -30,9 +30,9 @@
     "isin": "FR0011408798",
     "label": "Amundi Euro Liquidity",
     "category": "AV",
-    "value": 11040.4841,
+    "value": 11041.3508,
     "currency": "EUR",
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "status": "ok"
   },
   "FR0010149120": {
@@ -51,6 +51,6 @@
     "value": 110.76,
     "currency": "EUR",
     "date": "2026-12-15",
-    "status": "ok"
+    "status": "ancien"
   }
 }
