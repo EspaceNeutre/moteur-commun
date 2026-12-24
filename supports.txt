@@ -155,7 +155,7 @@ geo       = euro
 # ETF Amundi PEA MSCI Europe (FR0013412038), replication synthetique. Europe
 # large, Royaume-Uni et Suisse compris ; classee Europe.
 
-[ETF MSCI EMU physique]
+[ETF MSCI EMU physique (MFEC)]
 cle       = MFEC.PA
 enveloppe = PEA
 source    = yahoo
