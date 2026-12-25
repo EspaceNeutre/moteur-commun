@@ -1,4 +1,4 @@
-# Bonnes affaires : pre-analyse du 24/12/2026
+# Bonnes affaires : pre-analyse du 25/12/2026
 
 Univers 263 valeurs PEA ; 221 notees ; 37 passent tous les filtres. Fondamentaux du 2026-12-20 ; score de Piotroski connu pour 218 valeurs. Cours Yahoo du 2026-12-24.
 
