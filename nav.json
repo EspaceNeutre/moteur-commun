@@ -3,27 +3,27 @@
     "isin": "QS0009080175",
     "label": "Actions Internationales ESR",
     "category": "PEG",
-    "value": 41.16,
+    "value": 41.23,
     "currency": "EUR",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "status": "ok"
   },
   "QS0009080746": {
     "isin": "QS0009080746",
     "label": "Label Equilibre ESR",
     "category": "PEG",
-    "value": 326.86,
+    "value": 327.43,
     "currency": "EUR",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "status": "ok"
   },
   "QS0009080720": {
     "isin": "QS0009080720",
     "label": "Label Monetaire ESR",
     "category": "PEG",
-    "value": 1324.77,
+    "value": 1324.8703,
     "currency": "EUR",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "status": "ok"
   },
   "FR0011408798": {
