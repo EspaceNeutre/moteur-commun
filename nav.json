@@ -3,9 +3,9 @@
     "isin": "QS0009080175",
     "label": "Actions Internationales ESR",
     "category": "PEG",
-    "value": 41.03,
+    "value": 41.16,
     "currency": "EUR",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "status": "ok"
   },
   "QS0009080746": {
@@ -39,9 +39,9 @@
     "isin": "FR0010149120",
     "label": "Carmignac Securite",
     "category": "AV",
-    "value": 1928.51,
+    "value": 1928.62,
     "currency": "EUR",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "status": "ok"
   },
   "FR001400HHQ5": {
