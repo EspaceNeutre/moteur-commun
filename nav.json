@@ -39,16 +39,16 @@
     "isin": "FR0010149120",
     "label": "Carmignac Securite",
     "category": "AV",
-    "value": 1928.62,
+    "value": 1929.42,
     "currency": "EUR",
-    "date": "2026-12-24",
+    "date": "2026-12-28",
     "status": "ok"
   },
   "FR001400HHQ5": {
     "isin": "FR001400HHQ5",
     "label": "ODDO Global Target 2029",
     "category": "AV",
-    "value": 110.73,
+    "value": 110.74,
     "currency": "EUR",
     "date": "2026-12-22",
     "status": "ok"
