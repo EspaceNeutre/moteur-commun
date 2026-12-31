@@ -12,9 +12,9 @@
     "isin": "QS0009080746",
     "label": "Label Equilibre ESR",
     "category": "PEG",
-    "value": 327.18,
+    "value": 327.2,
     "currency": "EUR",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "status": "ok"
   },
   "QS0009080720": {
@@ -30,9 +30,9 @@
     "isin": "FR0011408798",
     "label": "Amundi Euro Liquidity",
     "category": "AV",
-    "value": 11048.1749,
+    "value": 11049.0743,
     "currency": "EUR",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "status": "ok"
   },
   "FR0010149120": {
@@ -48,7 +48,7 @@
     "isin": "FR001400HHQ5",
     "label": "ODDO Global Target 2029",
     "category": "AV",
-    "value": 110.78,
+    "value": 110.86,
     "currency": "EUR",
     "date": "2026-12-22",
     "status": "ok"
